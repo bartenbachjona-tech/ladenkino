@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ladenkino – Bildschirmwerbung für Schaufenster und Laden in Ingolstadt</title>
+<meta name="description" content="Ladenkino macht Ihr Schaufenster zum Kino: Bildschirme im Schaufenster und im Laden, Werbevideos und Betreuung aus einer Hand. Kostenloses Erstgespräch in Ingolstadt.">
+<meta property="og:title" content="Ladenkino – Ihr Schaufenster wird zum Kino">
+<meta property="og:description" content="Bildschirme im Schaufenster und im Laden, inklusive Werbevideos und Betreuung. Für Geschäfte in Ingolstadt.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1B0F14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B0F14'/%3E%3Crect x='6' y='8' width='20' height='13' rx='2' fill='%23FFC24A'/%3E%3Cpath d='M14 11.5v6l5-3z' fill='%231B0F14'/%3E%3Cpath d='M12 26h8' stroke='%23FFC24A' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --samt:#1B0F14; --samt2:#2A1820; --samt3:#3A2530; --rot:#B3262F; --birne:#FFC24A; --birne-tief:#F2A91A;
+    --creme:#F7F0E4; --papier:#FFFBF4; --tinte:#1E1418; --sub:#594850; --linie:#E4D7C6; --hell:#F3E7EA; --hell-sub:#D6C3C9;
+    --display:'Anton', Impact, 'Arial Narrow', sans-serif;
+    --text:'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; scroll-padding-top:80px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+  body { margin:0; background:var(--creme); color:var(--tinte); font-family:var(--text); font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  img, svg { display:block; }
+  a { color:inherit; }
+  :focus-visible { outline:3px solid var(--birne); outline-offset:3px; border-radius:6px; }
+  .huelle { max-width:1200px; margin:0 auto; padding:0 24px; }
+  .huelle > * { min-width:0; }
+  h1, h2, h3 { margin:0; font-weight:400; }
+  h1, h2 { font-family:var(--display); line-height:1.02; letter-spacing:.005em; text-wrap:balance; }
+  h2 { font-size:clamp(38px, 5.2vw, 64px); }
+  h3 { font-family:var(--text); font-weight:700; font-size:20px; line-height:1.3; }
+  p { margin:0; }
+  .lead { font-size:19px; max-width:56ch; }
+
+  .knopf { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:0 26px; border-radius:999px; border:0; background:var(--birne); color:var(--samt); font-family:var(--text); font-weight:700; font-size:17px; text-decoration:none; cursor:pointer; white-space:nowrap; transition:background .15s; }
+  .knopf:hover { background:var(--birne-tief); }
+  .knopf.rand { background:transparent; color:var(--hell); box-shadow:inset 0 0 0 1.5px rgba(243,231,234,.35); }
+  .knopf.rand:hover { box-shadow:inset 0 0 0 1.5px var(--hell); }
+
+  /* Kopf */
+  .kopf { position:sticky; top:0; z-index:20; background:rgba(27,15,20,.94); backdrop-filter:blur(10px); color:var(--hell); }
+  .kopf .huelle { display:flex; align-items:center; gap:28px; height:72px; }
+  .marke { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--hell); }
+  .marke b { font-family:var(--display); font-weight:400; font-size:28px; letter-spacing:.02em; }
+  .nav { display:flex; gap:26px; margin-left:auto; }
+  .nav a { color:var(--hell-sub); text-decoration:none; font-weight:500; font-size:15px; padding:8px 0; }
+  .nav a:hover { color:#fff; }
+  .kopf .knopf { min-height:44px; padding:0 20px; font-size:15px; }
+  @media (max-width: 880px) { .nav { display:none; } .kopf .knopf { margin-left:auto; } }
+  @media (max-width: 400px) { .kopf .knopf { padding:0 14px; font-size:14px; } .marke b { font-size:24px; } }
+
+  /* Hero */
+  .hero { background:radial-gradient(120% 80% at 78% 40%, #3B1A26 0%, var(--samt) 60%); color:var(--hell); padding:64px 0 96px; overflow:hidden; }
+  .hero .huelle { display:grid; grid-template-columns:minmax(0, 1.1fr) minmax(0, .9fr); gap:64px; align-items:center; }
+  .hero h1 { font-size:clamp(50px, 6.2vw, 84px); color:#fff; margin-bottom:28px; }
+  .hero h1 span { color:var(--birne); }
+  .hero .lead { color:var(--hell-sub); margin-bottom:36px; }
+  .hero-knoepfe { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:32px; }
+  .fakten { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:10px 26px; color:var(--hell-sub); font-size:15px; }
+  .fakten li { display:flex; align-items:center; gap:8px; }
+  @media (max-width: 920px) { .hero .huelle { grid-template-columns:1fr; gap:56px; } .hero { padding:40px 0 72px; } }
+  @media (max-width: 520px) { .hero-knoepfe .knopf { width:100%; white-space:normal; text-align:center; } }
+
+  /* Leuchtrahmen mit Bildschirm */
+  .leinwand { justify-self:center; width:min(100%, 380px); }
+  .leucht { position:relative; padding:22px; border-radius:26px; background:var(--rot);
+    box-shadow:0 0 0 6px #8A1B24, 0 30px 80px -20px rgba(255,194,74,.35); }
+  .leucht::before { content:""; position:absolute; inset:7px; border-radius:20px; pointer-events:none;
+    background:radial-gradient(circle, var(--birne) 0 3.2px, transparent 4px) 0 0 / 22px 22px; opacity:.95;
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite:xor; mask-composite:exclude; padding:9px; filter:drop-shadow(0 0 4px rgba(255,194,74,.8)); }
+  .bildschirm { position:relative; container-type:inline-size; aspect-ratio:9 / 16; border-radius:10px; overflow:hidden; background:#000; border:6px solid #0A0507; }
+  .folie { position:absolute; inset:0; padding:11cqw 9cqw; display:flex; flex-direction:column; justify-content:space-between; opacity:0; transition:opacity .9s ease; color:#fff; }
+  .folie.an { opacity:1; }
+  .folie small { font-size:5.6cqw; font-weight:700; opacity:.9; }
+  .folie strong { font-family:var(--display); font-weight:400; font-size:17cqw; line-height:.98; }
+  .folie em { font-style:normal; font-size:6cqw; line-height:1.35; }
+  .folie .pille { align-self:flex-start; background:#fff; color:var(--tinte); border-radius:999px; padding:3cqw 5.5cqw; font-size:5.6cqw; font-weight:700; }
+  .f1 { background:linear-gradient(160deg, #C2185B, #6A1B4D); }
+  .f2 { background:var(--birne); color:var(--samt); }
+  .f2 .pille { background:var(--samt); color:#fff; }
+  .f3 { background:linear-gradient(160deg, #1F3B73, #0F1B36); }
+  .jetzt { margin-top:18px; text-align:center; color:var(--hell-sub); font-size:14px; }
+  .jetzt b { color:var(--birne); font-weight:700; }
+  @media (prefers-reduced-motion: reduce) { .folie { transition:none; } }
+
+  /* Filmstreifen */
+  .film { height:34px; background:var(--samt); position:relative; }
+  .film::before, .film::after { content:""; position:absolute; left:0; right:0; height:8px; background:repeating-linear-gradient(90deg, transparent 0 10px, rgba(247,240,228,.85) 10px 22px, transparent 22px 32px); }
+  .film::before { top:6px; } .film::after { bottom:6px; }
+
+  section.abschnitt { padding:104px 0; }
+  @media (max-width: 760px) { section.abschnitt { padding:72px 0; } }
+
+  /* Statement */
+  .statement h2 { font-size:clamp(44px, 7.6vw, 112px); max-width:none; }
+  .statement h2 span { color:var(--rot); }
+  .drei { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:32px; margin-top:56px; padding-top:32px; border-top:2px solid var(--tinte); }
+  .drei p { color:var(--sub); margin-top:6px; }
+  @media (max-width: 760px) { .drei { grid-template-columns:1fr; gap:24px; } }
+
+  /* Programm (Leistungen) */
+  .programm { background:var(--papier); }
+  .kopfzeile { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:20px 56px; align-items:end; margin-bottom:48px; }
+  .kopfzeile .lead { color:var(--sub); }
+  @media (max-width: 860px) { .kopfzeile { grid-template-columns:1fr; } }
+  .spielplan { list-style:none; margin:0; padding:0; }
+  .spielplan li { display:grid; grid-template-columns:minmax(0, 300px) minmax(0, 1fr); gap:8px 40px; padding:26px 0; border-bottom:1px dashed #CDBBA6; align-items:baseline; }
+  .spielplan li:first-child { border-top:2px solid var(--tinte); }
+  .spielplan h3 { font-family:var(--display); font-weight:400; font-size:32px; line-height:1.05; }
+  .spielplan p { color:var(--sub); }
+  @media (max-width: 700px) { .spielplan li { grid-template-columns:1fr; } }
+
+  /* Ablauf als Tickets */
+  .ablauf-bereich { background:var(--samt); color:var(--hell); }
+  .ablauf-bereich .lead { color:var(--hell-sub); }
+  .tickets { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:18px; counter-reset:t; }
+  .ticket { position:relative; background:var(--creme); color:var(--tinte); border-radius:14px; padding:26px 22px 24px;
+    -webkit-mask:radial-gradient(circle 12px at 0 92px, #0000 98%, #000) left/51% 100% no-repeat, radial-gradient(circle 12px at 100% 92px, #0000 98%, #000) right/51% 100% no-repeat;
+            mask:radial-gradient(circle 12px at 0 92px, #0000 98%, #000) left/51% 100% no-repeat, radial-gradient(circle 12px at 100% 92px, #0000 98%, #000) right/51% 100% no-repeat; }
+  .ticket::before { counter-increment:t; content:counter(t); display:block; font-family:var(--display); font-size:46px; line-height:1; color:var(--rot); height:58px; }
+  .ticket::after { content:""; position:absolute; left:18px; right:18px; top:92px; border-top:2px dashed #CDBBA6; }
+  .ticket h3 { margin:24px 0 8px; }
+  .ticket p { color:var(--sub); font-size:16px; }
+  @media (max-width: 960px) { .tickets { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 540px) { .tickets { grid-template-columns:1fr; } }
+
+  /* Referenzen */
+  .referenzen { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:24px; }
+  .referenz { background:var(--papier); border:2px solid var(--tinte); border-radius:18px; padding:32px; display:flex; flex-direction:column; gap:10px; box-shadow:8px 8px 0 var(--tinte); }
+  .referenz .ort { color:var(--rot); font-weight:700; font-size:15px; }
+  .referenz h3 { font-family:var(--display); font-weight:400; font-size:40px; line-height:1; }
+  .referenz p { color:var(--sub); }
+  .referenz .tags { margin-top:auto; display:flex; flex-wrap:wrap; gap:8px; padding-top:14px; }
+  .referenz .tags span { background:var(--creme); border-radius:999px; padding:5px 13px; font-size:14px; font-weight:600; }
+  @media (max-width: 760px) { .referenzen { grid-template-columns:1fr; } .referenz { box-shadow:5px 5px 0 var(--tinte); } }
+
+  /* Termin */
+  .termin { background:var(--samt); color:var(--hell); }
+  .termin .huelle { display:grid; grid-template-columns:minmax(0, .8fr) minmax(0, 1.2fr); gap:56px; align-items:start; }
+  .termin h2 { color:#fff; margin-bottom:20px; }
+  .termin .lead { color:var(--hell-sub); margin-bottom:28px; }
+  .haken { list-style:none; padding:0; margin:0 0 32px; display:flex; flex-direction:column; gap:14px; }
+  .haken li { display:flex; gap:12px; align-items:flex-start; }
+  .haken svg { flex:none; margin-top:3px; }
+  .direkt { border-top:1px solid var(--samt3); padding-top:24px; }
+  .direkt p { color:var(--hell-sub); margin-bottom:14px; }
+  .direkt p b { color:#fff; }
+  .direkt .knoepfe { display:flex; flex-wrap:wrap; gap:10px; }
+  .direkt .knopf { min-height:46px; font-size:15px; padding:0 18px; }
+  @media (max-width: 920px) { .termin .huelle { grid-template-columns:1fr; gap:40px; } }
+
+  .karte { background:var(--papier); color:var(--tinte); border-radius:20px; padding:28px; box-shadow:0 0 0 6px var(--samt2), 0 30px 60px -30px rgba(0,0,0,.6); }
+  @media (max-width: 520px) { .karte { padding:20px 16px; } }
+  .schritt { display:flex; align-items:center; gap:10px; font-weight:700; font-size:16px; margin:0 0 14px; }
+  .schritt span { width:28px; height:28px; border-radius:50%; background:var(--samt); color:var(--birne); font-family:var(--display); font-size:15px; display:flex; align-items:center; justify-content:center; }
+  .tage { display:flex; gap:8px; overflow-x:auto; padding:2px 2px 8px; scrollbar-width:thin; max-width:100%; }
+  .tag { flex:0 0 auto; min-width:64px; padding:10px 8px; border:1.5px solid var(--linie); border-radius:14px; background:transparent; color:var(--tinte); cursor:pointer; text-align:center; font:inherit; line-height:1.3; }
+  .tag b { display:block; font-family:var(--display); font-weight:400; font-size:26px; line-height:1.15; }
+  .tag small { font-size:12px; color:var(--sub); }
+  .tag[aria-pressed="true"] { background:var(--samt); border-color:var(--samt); color:var(--birne); }
+  .tag[aria-pressed="true"] small { color:var(--hell); }
+  .zeiten { display:grid; grid-template-columns:repeat(auto-fill, minmax(84px, 1fr)); gap:8px; }
+  .zeit { min-height:48px; border:1.5px solid var(--linie); border-radius:12px; background:transparent; color:var(--tinte); cursor:pointer; font:inherit; font-weight:600; }
+  .zeit:hover, .tag:hover { border-color:var(--tinte); }
+  .zeit[aria-pressed="true"] { background:var(--birne); border-color:var(--birne); color:var(--samt); }
+  .laden-text { color:var(--sub); font-size:15px; }
+  #formular { display:none; margin-top:28px; padding-top:24px; border-top:2px dashed var(--linie); }
+  .gewaehlt { margin:0 0 18px; font-size:16px; }
+  .gewaehlt b { color:var(--rot); }
+  fieldset { border:0; padding:0; margin:0 0 18px; min-width:0; }
+  legend { font-size:14px; font-weight:600; color:var(--sub); margin-bottom:8px; padding:0; }
+  .arten { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px; }
+  .arten label { position:relative; display:flex; flex-direction:column; gap:2px; padding:12px; border:1.5px solid var(--linie); border-radius:12px; cursor:pointer; font-size:15px; font-weight:700; margin:0; }
+  .arten label small { font-weight:400; color:var(--sub); font-size:13px; }
+  .arten input { position:absolute; opacity:0; width:1px; height:1px; }
+  .arten label:has(input:checked) { border-color:var(--tinte); background:var(--creme); box-shadow:inset 0 0 0 1px var(--tinte); }
+  .arten label:has(input:focus-visible) { outline:3px solid var(--birne); outline-offset:2px; }
+  @media (max-width: 520px) { .arten { grid-template-columns:1fr; } .arten label { flex-direction:row; justify-content:space-between; align-items:center; } }
+  .felder { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .felder .voll { grid-column:1 / -1; }
+  @media (max-width: 560px) { .felder { grid-template-columns:1fr; } }
+  .feld label { display:block; font-size:14px; font-weight:600; color:var(--sub); margin-bottom:6px; }
+  input[type=text], input[type=email], input[type=tel], textarea { width:100%; min-height:50px; padding:12px 14px; border-radius:12px; border:1.5px solid var(--linie); background:#fff; color:var(--tinte); font:inherit; font-size:16px; }
+  textarea { min-height:0; resize:vertical; }
+  input:focus, textarea:focus { outline:none; border-color:var(--tinte); box-shadow:0 0 0 3px rgba(255,194,74,.55); }
+  .absenden { width:100%; margin-top:20px; min-height:56px; font-size:18px; }
+  .absenden:disabled { opacity:.6; cursor:default; }
+  .hinweis { color:var(--sub); font-size:13px; line-height:1.5; margin-top:12px; }
+  .fehler { color:#A11D26; font-size:15px; margin-top:10px; font-weight:600; }
+  .banner { border-radius:12px; padding:14px 16px; margin-bottom:20px; background:var(--creme); font-size:15px; line-height:1.5; }
+  .fertig { text-align:center; padding:28px 8px; }
+  .fertig h3 { font-family:var(--display); font-weight:400; font-size:44px; margin:18px 0 10px; }
+  .fertig p { color:var(--sub); margin:6px auto; max-width:40ch; }
+  .fertig svg { margin:0 auto; }
+
+  /* FAQ */
+  .faq { max-width:860px; }
+  .faq details { border-bottom:1px dashed #CDBBA6; }
+  .faq details:first-child { border-top:2px solid var(--tinte); }
+  .faq summary { list-style:none; cursor:pointer; padding:22px 48px 22px 0; position:relative; font-weight:700; font-size:20px; }
+  .faq summary::-webkit-details-marker { display:none; }
+  .faq summary::after { content:"+"; position:absolute; right:6px; top:50%; transform:translateY(-50%); font-family:var(--display); font-size:34px; color:var(--rot); line-height:1; }
+  .faq details[open] summary::after { content:"–"; }
+  .faq details p { padding:0 0 24px; color:var(--sub); max-width:66ch; }
+
+  /* Schlussvorhang */
+  .vorhang { background:var(--rot); color:#fff; text-align:center; padding:96px 0; position:relative; overflow:hidden;
+    background-image:repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 2px, transparent 2px 34px, rgba(255,255,255,.05) 34px 36px, transparent 36px 70px); }
+  .vorhang h2 { font-size:clamp(44px, 7vw, 96px); margin:0 auto 18px; max-width:16ch; }
+  .vorhang p { font-size:19px; margin:0 auto 32px; max-width:46ch; color:#FBE3E5; }
+
+  .fuss-bereich { background:var(--samt); color:var(--hell-sub); padding:36px 0 110px; font-size:14px; }
+  .fuss-bereich .huelle { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+  .fuss-bereich nav { display:flex; gap:20px; }
+
+  .leiste { position:fixed; left:12px; right:12px; bottom:12px; z-index:30; display:none; }
+  .leiste .knopf { width:100%; box-shadow:0 12px 30px -8px rgba(0,0,0,.6); }
+  @media (max-width: 760px) { .leiste.sichtbar { display:block; } }
+</style>
+</head>
+<body>
+
+<header class="kopf">
+  <div class="huelle">
+    <a class="marke" href="#" aria-label="Ladenkino, zum Seitenanfang">
+      <svg width="36" height="32" viewBox="0 0 36 32" aria-hidden="true"><rect x="1" y="1" width="34" height="22" rx="4" fill="#FFC24A"/><path d="M15 7v10l8-5z" fill="#1B0F14"/><path d="M12 30h12" stroke="#FFC24A" stroke-width="3" stroke-linecap="round"/></svg>
+      <b>Ladenkino</b>
+    </a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#programm">Leistungen</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#referenzen">Referenzen</a>
+      <a href="#faq">Fragen</a>
+    </nav>
+    <a class="knopf" href="#termin">Termin buchen</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="huelle">
+      <div>
+        <h1>Ihr Schaufenster wird zum <span>Kino.</span></h1>
+        <p class="lead">Wir bringen Bildschirme in Ihr Schaufenster und in Ihren Laden, drehen die Werbevideos dafür und kümmern uns danach um alles. Für Studios, Salons und Geschäfte in Ingolstadt.</p>
+        <div class="hero-knoepfe">
+          <a class="knopf" href="#termin">Kostenloses Erstgespräch buchen</a>
+          <a class="knopf rand" href="tel:+4915170160807">Lieber anrufen</a>
+        </div>
+        <ul class="fakten">
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.5" fill="none" stroke="#FFC24A" stroke-width="1.6"/><path d="M9 5v4l2.6 1.6" fill="none" stroke="#FFC24A" stroke-width="1.6" stroke-linecap="round"/></svg>30 Minuten, kostenlos</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 16s5.5-4.8 5.5-9a5.5 5.5 0 0 0-11 0c0 4.2 5.5 9 5.5 9z" fill="none" stroke="#FFC24A" stroke-width="1.6"/><circle cx="9" cy="7" r="1.9" fill="#FFC24A"/></svg>Vor Ort, per Video oder Telefon</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.4l3.4 3.3 7.6-7.7" fill="none" stroke="#FFC24A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Videos inklusive</li>
+        </ul>
+      </div>
+
+      <figure class="leinwand" aria-label="Beispiel: Bildschirm mit wechselnder Werbung, eingerahmt wie eine Kino-Leuchtreklame" style="margin:0">
+        <div class="leucht">
+          <div class="bildschirm" aria-hidden="true">
+            <div class="folie f1 an"><small>Heute im Studio</small><strong>Noch Termine frei.</strong><span class="pille">Einfach reinkommen</span></div>
+            <div class="folie f2"><small>Neu ab dieser Woche</small><strong>Die Herbst&shy;farben sind da.</strong><em>Fragen Sie an der Theke nach.</em></div>
+            <div class="folie f3"><small>Folgen Sie uns</small><strong>Mehr auf Instagram.</strong><span class="pille">@ihrgeschaeft</span></div>
+          </div>
+        </div>
+        <figcaption class="jetzt"><b>Jetzt läuft:</b> Ihre Werbung, rund um die Uhr</figcaption>
+      </figure>
+    </div>
+  </section>
+  <div class="film" aria-hidden="true"></div>
+
+  <section class="abschnitt statement" aria-labelledby="t-statement">
+    <div class="huelle">
+      <h2 id="t-statement">Ein Plakat steht still. <span>Ihr Ladenkino läuft.</span></h2>
+      <div class="drei">
+        <div><h3>Bewegung fällt auf</h3><p>Ein laufendes Video sieht man von der anderen Straßenseite. Ein Plakat übersieht man nach ein paar Tagen.</p></div>
+        <div><h3>Immer aktuell</h3><p>Neue Angebote oder freie Termine tauschen wir aus der Ferne aus, ohne Druck und ohne Anfahrt.</p></div>
+        <div><h3>Kein Aufwand für Sie</h3><p>Sie schicken uns Infos und Fotos. Wir machen daraus Videos und spielen sie aus.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="abschnitt programm" id="programm" aria-labelledby="t-programm">
+    <div class="huelle">
+      <div class="kopfzeile">
+        <h2 id="t-programm">Unser Programm für Ihren Laden</h2>
+        <p class="lead">Alles aus einer Hand, vom Bildschirm bis zum Video. Um Technik müssen Sie sich nicht kümmern.</p>
+      </div>
+      <ul class="spielplan">
+        <li><h3>Schaufenster-Display</h3><p>Ein heller Bildschirm hinter der Scheibe, der nach draußen wirbt, auch abends und am Wochenende.</p></li>
+        <li><h3>Bildschirm im Laden</h3><p>Für Wartebereich oder Theke: Preise, Angebote, Ihre Arbeiten und Ihr Instagram, während Kunden warten. Hängt schon ein Fernseher, nutzen wir ihn oft einfach mit.</p></li>
+        <li><h3>Werbevideos</h3><p>Aus Ihren Infos und Fotos gestalten wir passende Videos in Ihrem Stil und passen sie an, bis sie Ihnen gefallen.</p></li>
+        <li><h3>Laufende Betreuung</h3><p>Wir richten alles ein, steuern die Inhalte aus der Ferne und tauschen sie aus, wenn Sie etwas Neues haben.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="film" aria-hidden="true"></div>
+  <section class="abschnitt ablauf-bereich" id="ablauf" aria-labelledby="t-ablauf">
+    <div class="huelle">
+      <div class="kopfzeile">
+        <h2 id="t-ablauf" style="color:#fff">In vier Schritten zur Premiere</h2>
+        <p class="lead">Vom ersten Gespräch bis zum ersten Video vergehen meist nur wenige Tage.</p>
+      </div>
+      <ol class="tickets">
+        <li class="ticket"><h3>Erstgespräch</h3><p>30 Minuten vor Ort, per Video oder Telefon. Wir klären, wo ein Bildschirm bei Ihnen am meisten bringt.</p></li>
+        <li class="ticket"><h3>Passende Hardware</h3><p>Wir empfehlen ein Gerät, Sie kaufen es auf Ihre Firma und es gehört Ihnen. Wir richten alles ein.</p></li>
+        <li class="ticket"><h3>Ihre Videos</h3><p>Aus Ihren Infos und Fotos machen wir die Werbevideos und stimmen sie mit Ihnen ab.</p></li>
+        <li class="ticket"><h3>Premiere</h3><p>Die Videos laufen automatisch. Neue Angebote schicken Sie uns einfach, wir tauschen sie aus.</p></li>
+      </ol>
+    </div>
+  </section>
+  <div class="film" aria-hidden="true"></div>
+
+  <section class="abschnitt" id="referenzen" aria-labelledby="t-referenzen">
+    <div class="huelle">
+      <div class="kopfzeile">
+        <h2 id="t-referenzen">Schon im Programm</h2>
+        <p class="lead" style="color:var(--sub)">Diese Geschäfte in Ingolstadt werben bereits mit uns. Wir starten bewusst lokal, damit wir schnell bei Ihnen sind.</p>
+      </div>
+      <div class="referenzen">
+        <article class="referenz">
+          <span class="ort">Nagelstudio, Ingolstadt</span>
+          <h3>Felicity Nails</h3>
+          <p>Wir betreuen den Bildschirm im Laden und spielen die Inhalte nach den Wünschen der Inhaberin aus.</p>
+          <div class="tags"><span>Bildschirm im Laden</span><span>Betreuung</span></div>
+        </article>
+        <article class="referenz">
+          <span class="ort">Beauty-Studio, Ingolstadt</span>
+          <h3>Tommy Beauty Studio</h3>
+          <p>Werbung im Schaufenster und auf dem Bildschirm im Studio. Aus den Infos und Ideen des Studios entstehen die Werbevideos.</p>
+          <div class="tags"><span>Schaufenster-Display</span><span>Bildschirm im Laden</span><span>Werbevideos</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="abschnitt termin" id="termin" aria-labelledby="t-termin">
+    <div class="huelle">
+      <div>
+        <h2 id="t-termin">Ihr kostenloses Erstgespräch</h2>
+        <p class="lead">Suchen Sie sich einen freien Termin aus. Die Bestätigung kommt sofort per Mail, eine Erinnerung vorher.</p>
+        <ul class="haken">
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#FFC24A" stroke-width="1.6"/><path d="M6 10.2l2.8 2.8L14 7.5" fill="none" stroke="#FFC24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Wir schauen, wo ein Bildschirm bei Ihnen am meisten bringt</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#FFC24A" stroke-width="1.6"/><path d="M6 10.2l2.8 2.8L14 7.5" fill="none" stroke="#FFC24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Sie sehen Beispiele, wie Ihre Werbung aussehen kann</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#FFC24A" stroke-width="1.6"/><path d="M6 10.2l2.8 2.8L14 7.5" fill="none" stroke="#FFC24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Sie bekommen ein festes Angebot, kostenlos und unverbindlich</li>
+        </ul>
+        <div class="direkt">
+          <p>Ihre Ansprechpartner: <b>Jona Bartenbach und Jakob Able</b>. Lieber direkt sprechen?</p>
+          <div class="knoepfe">
+            <a class="knopf rand" href="tel:+4915170160807">+49 151 70160807</a>
+            <a class="knopf rand" href="https://wa.me/4915170160807?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20Ladenkino." target="_blank" rel="noopener">WhatsApp schreiben</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="karte" id="app" aria-live="polite">
+        <div id="banner"></div>
+        <p class="schritt"><span>1</span>Tag wählen</p>
+        <p id="laden" class="laden-text">Freie Termine werden geladen …</p>
+        <div class="tage" id="tage" role="group" aria-label="Tag wählen"></div>
+        <div id="zeitenBox" hidden>
+          <p class="schritt" style="margin-top:24px"><span>2</span>Uhrzeit wählen</p>
+          <div class="zeiten" id="zeiten" role="group" aria-label="Uhrzeit wählen"></div>
+        </div>
+        <form id="formular" novalidate>
+          <p class="schritt"><span>3</span>Ihre Angaben</p>
+          <p class="gewaehlt">Termin: <b id="auswahl"></b></p>
+          <fieldset>
+            <legend>Wie möchten Sie sprechen?</legend>
+            <div class="arten">
+              <label><input type="radio" name="art" value="meet" checked>Video-Call<small>Google Meet</small></label>
+              <label><input type="radio" name="art" value="telefon">Telefon<small>Wir rufen Sie an</small></label>
+              <label><input type="radio" name="art" value="vorort">Vor Ort<small>Wir kommen vorbei</small></label>
+            </div>
+          </fieldset>
+          <div class="felder">
+            <div class="feld"><label for="name">Ihr Name *</label><input type="text" id="name" autocomplete="name" required></div>
+            <div class="feld"><label for="email">E-Mail *</label><input type="email" id="email" autocomplete="email" required></div>
+            <div class="feld"><label for="telefon" id="telefonLabel">Telefon (optional)</label><input type="tel" id="telefon" autocomplete="tel"></div>
+            <div class="feld"><label for="geschaeft">Ihr Geschäft (optional)</label><input type="text" id="geschaeft" autocomplete="organization"></div>
+            <div class="feld voll" id="adresseFeld"><label for="adresse">Adresse Ihres Geschäfts *</label><input type="text" id="adresse" autocomplete="street-address" placeholder="Straße, Hausnummer, Ort"></div>
+            <div class="feld voll"><label for="notiz">Möchten Sie uns vorab etwas sagen? (optional)</label><textarea id="notiz" rows="2"></textarea></div>
+          </div>
+          <button class="knopf absenden" id="absenden" type="submit">Termin buchen</button>
+          <p class="hinweis">Ihre Angaben verwenden wir nur für diesen Termin, mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>. Absagen können Sie jederzeit über den Link in der Bestätigungsmail.</p>
+          <p class="fehler" id="fehler" role="alert"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="abschnitt" id="faq" aria-labelledby="t-faq">
+    <div class="huelle">
+      <div class="kopfzeile"><h2 id="t-faq">Häufige Fragen</h2></div>
+      <div class="faq">
+        <details open><summary>Was kostet das?</summary><p>Sie zahlen eine einmalige Einrichtung und eine feste monatliche Betreuung, darin sind die Videos enthalten. Den Bildschirm kaufen Sie selbst, er gehört Ihnen. Die genauen Preise hängen davon ab, was Sie brauchen. Im Erstgespräch bekommen Sie ein festes Angebot ohne versteckte Kosten.</p></details>
+        <details><summary>Ich habe schon einen Fernseher. Brauche ich Sie trotzdem?</summary><p>Gerade dann lohnt es sich: Wir machen aus dem Fernseher einen Werbebildschirm, gestalten die Videos und tauschen sie aus der Ferne aus. Sie müssen nichts mehr selbst einstellen.</p></details>
+        <details><summary>Wer macht die Videos?</summary><p>Wir. Sie schicken uns Infos, Fotos oder Ideen, wir gestalten daraus die Werbevideos und passen sie an, bis sie Ihnen gefallen.</p></details>
+        <details><summary>Kann ich die Inhalte ändern lassen?</summary><p>Ja. Haben Sie ein neues Angebot oder eine Aktion, schicken Sie uns kurz Bescheid. Wir tauschen die Inhalte aus der Ferne aus.</p></details>
+        <details><summary>Arbeiten Sie nur in Ingolstadt?</summary><p>Wir starten in Ingolstadt und Umgebung, damit wir schnell vor Ort sind. Per Video-Call beraten wir auch Geschäfte außerhalb.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="vorhang" aria-labelledby="t-vorhang">
+    <div class="huelle">
+      <h2 id="t-vorhang">Vorhang auf für Ihren Laden.</h2>
+      <p>In 30 Minuten wissen Sie, was ein Bildschirm bei Ihnen bringt und was er kostet.</p>
+      <a class="knopf" href="#termin">Kostenloses Erstgespräch buchen</a>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss-bereich">
+  <div class="huelle">
+    <span>Ladenkino – Jakob Maximilian Able &amp; Jona Ruben Bartenbach GbR, Wolnzach</span>
+    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+  </div>
+</footer>
+
+<div class="leiste" id="leiste"><a class="knopf" href="#termin">Kostenloses Erstgespräch buchen</a></div>
+
+<script>
+  var API = 'https://script.google.com/macros/s/AKfycbwKT13YJ6-_e1a2DOoq0NDrURzvdd9ZQpOatnmT5WQm04E6NGGZa_V5t5EADKDhSNNNmA/exec';
+  var MAX_TAGE = 10;
+
+  var $ = function (id) { return document.getElementById(id); };
+  var P = new URLSearchParams(location.search);
+  var KONTAKT = 'Sie erreichen uns auch unter +49 151 70160807 oder bartenbach.jona@gmail.com.';
+  var ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Mobile Termin-Leiste nur zeigen, wenn weder Hero noch Buchung sichtbar sind
+  if ('IntersectionObserver' in window) {
+    var sichtbar = {}, leiste = $('leiste');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { sichtbar[e.target.id || 'hero'] = e.isIntersecting; });
+      leiste.classList.toggle('sichtbar', !sichtbar.termin && !sichtbar.hero);
+    });
+    io.observe($('termin')); io.observe(document.querySelector('.hero'));
+  }
+
+  // Bildschirm-Folien wechseln
+  (function () {
+    var f = document.querySelectorAll('.folie'), i = 0;
+    if (ruhig) return;
+    setInterval(function () { f[i].classList.remove('an'); i = (i + 1) % f.length; f[i].classList.add('an'); }, 3200);
+  })();
+
+  function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function holen(params) {
+    var q = Object.keys(params).map(function (k) { return k + '=' + encodeURIComponent(params[k]); }).join('&');
+    return fetch(API + '?' + q).then(function (r) { return r.json(); });
+  }
+  function senden(daten) {
+    return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(daten) }).then(function (r) { return r.json(); });
+  }
+
+  var tage = [], gewaehlt = null, gewaehltText = '';
+  function monat(iso) { return ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'][+iso.slice(5, 7) - 1]; }
+  function zeigeTage(t) {
+    tage = t.slice(0, MAX_TAGE);
+    var l = $('laden');
+    if (!tage.length) { l.textContent = 'Gerade sind keine Termine frei. Rufen Sie uns gern direkt an: +49 151 70160807.'; return; }
+    l.hidden = true;
+    $('tage').innerHTML = tage.map(function (d, i) {
+      var p = d.label.split(', ');
+      return '<button type="button" class="tag" aria-pressed="false" data-i="' + i + '" aria-label="' + esc(d.label) + '"><small>' + esc(p[0]) + '</small><b>' + esc(p[1].slice(0, 2)) + '</b><small>' + monat(d.datum) + '</small></button>';
+    }).join('');
+    tagW(0);
+  }
+  function tagW(i) {
+    document.querySelectorAll('.tag').forEach(function (e, j) { e.setAttribute('aria-pressed', i === j); });
+    $('zeitenBox').hidden = false;
+    $('zeiten').innerHTML = tage[i].slots.map(function (s) {
+      return '<button type="button" class="zeit" aria-pressed="false" data-iso="' + esc(s.iso) + '" data-txt="' + esc(tage[i].label + ' um ' + s.zeit + ' Uhr') + '">' + esc(s.zeit) + '</button>';
+    }).join('');
+    gewaehlt = null; $('formular').style.display = 'none';
+  }
+  function zeitW(el) {
+    document.querySelectorAll('.zeit').forEach(function (e) { e.setAttribute('aria-pressed', 'false'); });
+    el.setAttribute('aria-pressed', 'true'); gewaehlt = el.dataset.iso; gewaehltText = el.dataset.txt;
+    $('auswahl').textContent = gewaehltText;
+    var f = $('formular'); f.style.display = 'block';
+    f.scrollIntoView({ behavior: ruhig ? 'auto' : 'smooth', block: 'start' });
+  }
+  $('tage').addEventListener('click', function (e) { var b = e.target.closest('.tag'); if (b) tagW(+b.dataset.i); });
+  $('zeiten').addEventListener('click', function (e) { var b = e.target.closest('.zeit'); if (b) zeitW(b); });
+
+  function art() { return document.querySelector('input[name=art]:checked').value; }
+  function artAnpassen() {
+    $('adresseFeld').hidden = art() !== 'vorort';
+    $('telefonLabel').textContent = art() === 'telefon' ? 'Telefon *' : 'Telefon (optional)';
+  }
+  document.querySelectorAll('input[name=art]').forEach(function (r) { r.addEventListener('change', artAnpassen); });
+  artAnpassen();
+
+  function laden() {
+    holen({ action: 'slots' }).then(function (r) {
+      if (!r.ok) throw new Error(r.error);
+      zeigeTage(r.slots || []);
+    }).catch(function () {
+      $('laden').textContent = 'Die Termine konnten gerade nicht geladen werden. Bitte laden Sie die Seite neu. ' + KONTAKT;
+    });
+  }
+
+  function erfolg(zeit, email) {
+    var a = art();
+    var ort = a === 'meet' ? 'Der Google-Meet-Link steht in der Bestätigung.' : a === 'vorort' ? 'Wir kommen zur angegebenen Adresse zu Ihnen.' : 'Wir rufen Sie zur vereinbarten Zeit an.';
+    $('app').innerHTML = '<div class="fertig"><svg width="64" height="64" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#FFC24A"/><path d="M17 28.5L24.5 36 39 20.5" fill="none" stroke="#1B0F14" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+      '<h3>Termin gebucht</h3><p><b>' + esc(zeit) + '</b></p><p>' + ort + '</p><p>Die Bestätigung ist unterwegs an <b>' + esc(email) + '</b>. Sie werden vorher erinnert. Keine Mail da? Schauen Sie bitte auch im Spam-Ordner nach.</p>' +
+      '<p style="margin-top:18px">Bis bald!<br>Jona und Jakob</p></div>';
+    $('app').scrollIntoView({ block: 'start' });
+  }
+
+  $('formular').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var v = function (k) { return $(k).value.trim(); };
+    var f = $('fehler'); f.textContent = '';
+    if (!gewaehlt) { f.textContent = 'Bitte wählen Sie zuerst eine Uhrzeit.'; return; }
+    if (!v('name')) { f.textContent = 'Bitte geben Sie Ihren Namen an.'; $('name').focus(); return; }
+    if (!/^\S+@\S+\.\S+$/.test(v('email'))) { f.textContent = 'Bitte geben Sie eine gültige E-Mail-Adresse an, damit wir Ihnen die Bestätigung schicken können.'; $('email').focus(); return; }
+    if (art() === 'telefon' && v('telefon').replace(/\D/g, '').length < 6) { f.textContent = 'Für ein Telefonat brauchen wir Ihre Telefonnummer.'; $('telefon').focus(); return; }
+    if (art() === 'vorort' && !v('adresse')) { f.textContent = 'Für einen Termin vor Ort brauchen wir die Adresse Ihres Geschäfts.'; $('adresse').focus(); return; }
+    var btn = $('absenden'); btn.disabled = true; btn.textContent = 'Wird gebucht …';
+    var daten = { action: 'buchen', iso: gewaehlt, art: art(), name: v('name'), geschaeft: v('geschaeft') || v('name'), email: v('email'), telefon: v('telefon'), adresse: art() === 'vorort' ? v('adresse') : '', interesse: '', notiz: v('notiz') };
+    senden(daten).then(function (r) {
+      if (!r.ok) { f.textContent = r.error || 'Das hat nicht geklappt. Bitte versuchen Sie es noch einmal.'; btn.disabled = false; btn.textContent = 'Termin buchen'; if (/vergeben/.test(r.error || '')) laden(); return; }
+      erfolg(r.zeit, daten.email);
+    }).catch(function () {
+      f.textContent = 'Die Buchung konnte gerade nicht gesendet werden. Bitte versuchen Sie es gleich noch einmal. ' + KONTAKT;
+      btn.disabled = false; btn.textContent = 'Termin buchen';
+    });
+  });
+
+  // Absage über den Link aus der Mail: ?absagen=<ID>&t=<Token>
+  if (P.get('absagen')) {
+    $('banner').innerHTML = '<div class="banner">Ihr Termin wird abgesagt …</div>';
+    laden();
+    senden({ action: 'absagen', id: P.get('absagen'), t: P.get('t') || '' }).then(function (r) {
+      $('banner').innerHTML = '<div class="banner">' + (r.ok ? (r.schonAbgesagt ? 'Dieser Termin war bereits abgesagt.' : '<b>Ihr Termin am ' + esc(r.zeit) + ' ist abgesagt.</b>') : 'Der Termin wurde nicht gefunden. Vielleicht ist er schon abgesagt.') +
+        '<br>Sie können sich hier direkt einen neuen Termin aussuchen.</div>';
+    }).catch(function () {
+      $('banner').innerHTML = '<div class="banner">Die Absage konnte gerade nicht bestätigt werden. Bitte öffnen Sie den Link aus der Mail noch einmal.</div>';
+    });
+    setTimeout(function () { $('termin').scrollIntoView(); }, 50);
+  } else {
+    laden();
+  }
+</script>
+</body>
+</html>
