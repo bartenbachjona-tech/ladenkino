@@ -3,182 +3,190 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ladenkino – Bildschirmwerbung für Schaufenster und Laden in Ingolstadt</title>
-<meta name="description" content="Ladenkino macht Ihr Schaufenster zum Kino: Bildschirme im Schaufenster und im Laden, Werbevideos und Betreuung aus einer Hand. Kostenloses Erstgespräch in Ingolstadt.">
-<meta property="og:title" content="Ladenkino – Ihr Schaufenster wird zum Kino">
-<meta property="og:description" content="Bildschirme im Schaufenster und im Laden, inklusive Werbevideos und Betreuung. Für Geschäfte in Ingolstadt.">
+<title>Ladenkino – Bildschirmwerbung für Schaufenster und Laden</title>
+<meta name="description" content="Ladenkino bringt Bildschirme in Ihr Schaufenster und Ihren Laden, erstellt die Folien aus Ihren Bildern und Infos und kümmert sich um alles. Kostenloses 10-Minuten-Erstgespräch.">
+<meta property="og:title" content="Ladenkino – Ihr Laden verdient einen Auftritt">
+<meta property="og:description" content="Bildschirmwerbung für Schaufenster und Laden, inklusive Folien und Betreuung.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#1B0F14">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B0F14'/%3E%3Crect x='6' y='8' width='20' height='13' rx='2' fill='%23FFC24A'/%3E%3Cpath d='M14 11.5v6l5-3z' fill='%231B0F14'/%3E%3Cpath d='M12 26h8' stroke='%23FFC24A' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#2A201D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%232A201D'/%3E%3Crect x='6' y='8' width='28' height='25' rx='4' fill='none' stroke='%23D4AE6A' stroke-width='2.6'/%3E%3Cpath d='M7.5 9h25v5q-2.5 3.2-5 0q-2.5 3.2-5 0q-2.5 3.2-5 0q-2.5 3.2-5 0q-2.5 3.2-5 0z' fill='%23D4AE6A'/%3E%3Cpath d='M17 19v9l7.5-4.5z' fill='%23D4AE6A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --samt:#1B0F14; --samt2:#2A1820; --samt3:#3A2530; --rot:#B3262F; --birne:#FFC24A; --birne-tief:#F2A91A;
-    --creme:#F7F0E4; --papier:#FFFBF4; --tinte:#1E1418; --sub:#594850; --linie:#E4D7C6; --hell:#F3E7EA; --hell-sub:#D6C3C9;
-    --display:'Anton', Impact, 'Arial Narrow', sans-serif;
-    --text:'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    --braun:#2A201D; --braun2:#352925; --braun3:#4A3B35; --gold:#D4AE6A; --gold-hell:#EFD7A2; --gold-tief:#A77D3C;
+    --creme:#FBF4E9; --papier:#FFFCF6; --tinte:#2A201D; --sub:#5E5049; --linie:#E6D8C5; --hell:#F7EEE2; --hell-sub:#CDBFB2;
+    --minus:#9B4A3C; --plus:#3F7A4E;
+    --serif:'Lora', Georgia, 'Times New Roman', serif;
+    --text:'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
   }
   * { box-sizing:border-box; }
   html { scroll-behavior:smooth; scroll-padding-top:80px; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
-  body { margin:0; background:var(--creme); color:var(--tinte); font-family:var(--text); font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  body { margin:0; background:var(--creme); color:var(--tinte); font-family:var(--text); font-size:16px; line-height:1.65; -webkit-font-smoothing:antialiased; }
   img, svg { display:block; }
   a { color:inherit; }
-  :focus-visible { outline:3px solid var(--birne); outline-offset:3px; border-radius:6px; }
+  :focus-visible { outline:3px solid var(--gold); outline-offset:3px; border-radius:6px; }
   .huelle { max-width:1200px; margin:0 auto; padding:0 24px; }
   .huelle > * { min-width:0; }
-  h1, h2, h3 { margin:0; font-weight:400; }
-  h1, h2 { font-family:var(--display); line-height:1.02; letter-spacing:.005em; text-wrap:balance; }
-  h2 { font-size:clamp(38px, 5.2vw, 64px); }
-  h3 { font-family:var(--text); font-weight:700; font-size:20px; line-height:1.3; }
+  h1, h2, h3 { margin:0; }
+  h1, h2 { font-family:var(--serif); font-weight:500; line-height:1.1; letter-spacing:-0.01em; text-wrap:balance; }
+  h2 { font-size:clamp(34px, 4.6vw, 54px); }
+  h3 { font-family:var(--text); font-weight:600; font-size:18px; line-height:1.35; }
   p { margin:0; }
-  .lead { font-size:19px; max-width:56ch; }
+  .lead { font-size:18px; max-width:56ch; }
+  .gold { font-style:italic; font-weight:600; background:linear-gradient(180deg, var(--gold-hell), var(--gold) 55%, var(--gold-tief)); -webkit-background-clip:text; background-clip:text; color:transparent; padding-right:.06em; }
 
-  .knopf { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:0 26px; border-radius:999px; border:0; background:var(--birne); color:var(--samt); font-family:var(--text); font-weight:700; font-size:17px; text-decoration:none; cursor:pointer; white-space:nowrap; transition:background .15s; }
-  .knopf:hover { background:var(--birne-tief); }
-  .knopf.rand { background:transparent; color:var(--hell); box-shadow:inset 0 0 0 1.5px rgba(243,231,234,.35); }
-  .knopf.rand:hover { box-shadow:inset 0 0 0 1.5px var(--hell); }
+  .knopf { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:0 26px; border-radius:999px; border:0; background:linear-gradient(180deg, var(--gold-hell), var(--gold)); color:var(--braun); font-family:var(--text); font-weight:600; font-size:16px; text-decoration:none; cursor:pointer; white-space:nowrap; transition:filter .15s; }
+  .knopf:hover { filter:brightness(1.06); }
+  .knopf.rand { background:transparent; color:var(--hell); box-shadow:inset 0 0 0 1.5px rgba(212,174,106,.5); }
+  .knopf.rand:hover { box-shadow:inset 0 0 0 1.5px var(--gold); filter:none; }
 
   /* Kopf */
-  .kopf { position:sticky; top:0; z-index:20; background:rgba(27,15,20,.94); backdrop-filter:blur(10px); color:var(--hell); }
+  .kopf { position:sticky; top:0; z-index:20; background:rgba(42,32,29,.95); backdrop-filter:blur(10px); color:var(--hell); }
   .kopf .huelle { display:flex; align-items:center; gap:28px; height:72px; }
-  .marke { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--hell); }
-  .marke b { font-family:var(--display); font-weight:400; font-size:28px; letter-spacing:.02em; }
+  .marke { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .marke b { font-family:var(--serif); font-weight:600; font-size:22px; letter-spacing:.2em; color:var(--gold); }
   .nav { display:flex; gap:26px; margin-left:auto; }
   .nav a { color:var(--hell-sub); text-decoration:none; font-weight:500; font-size:15px; padding:8px 0; }
   .nav a:hover { color:#fff; }
   .kopf .knopf { min-height:44px; padding:0 20px; font-size:15px; }
   @media (max-width: 880px) { .nav { display:none; } .kopf .knopf { margin-left:auto; } }
-  @media (max-width: 400px) { .kopf .knopf { padding:0 14px; font-size:14px; } .marke b { font-size:24px; } }
+  @media (max-width: 420px) { .kopf .knopf { padding:0 14px; font-size:14px; } .marke b { font-size:18px; letter-spacing:.14em; } .marke svg { width:30px; height:28px; } }
 
   /* Hero */
-  .hero { background:radial-gradient(120% 80% at 78% 40%, #3B1A26 0%, var(--samt) 60%); color:var(--hell); padding:64px 0 96px; overflow:hidden; }
-  .hero .huelle { display:grid; grid-template-columns:minmax(0, 1.1fr) minmax(0, .9fr); gap:64px; align-items:center; }
-  .hero h1 { font-size:clamp(50px, 6.2vw, 84px); color:#fff; margin-bottom:28px; }
-  .hero h1 span { color:var(--birne); }
-  .hero .lead { color:var(--hell-sub); margin-bottom:36px; }
-  .hero-knoepfe { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:32px; }
-  .fakten { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:10px 26px; color:var(--hell-sub); font-size:15px; }
+  .hero { background:radial-gradient(90% 90% at 80% 45%, #43342D 0%, var(--braun) 62%); color:var(--hell); padding:64px 0 88px; overflow:hidden; }
+  .hero .huelle { display:grid; grid-template-columns:minmax(0, .95fr) minmax(0, 1.05fr); gap:56px; align-items:center; }
+  .hero h1 { font-size:clamp(46px, 5.8vw, 80px); color:#FFF8EE; margin-bottom:26px; }
+  .hero .lead { color:var(--hell-sub); margin-bottom:34px; }
+  .hero-knoepfe { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:30px; }
+  .fakten { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:10px 26px; color:var(--hell-sub); font-size:14px; }
   .fakten li { display:flex; align-items:center; gap:8px; }
-  @media (max-width: 920px) { .hero .huelle { grid-template-columns:1fr; gap:56px; } .hero { padding:40px 0 72px; } }
+  @media (max-width: 960px) { .hero .huelle { grid-template-columns:1fr; gap:48px; } .hero { padding:40px 0 64px; } }
   @media (max-width: 520px) { .hero-knoepfe .knopf { width:100%; white-space:normal; text-align:center; } }
 
-  /* Leuchtrahmen mit Bildschirm */
-  .leinwand { justify-self:center; width:min(100%, 380px); }
-  .leucht { position:relative; padding:22px; border-radius:26px; background:var(--rot);
-    box-shadow:0 0 0 6px #8A1B24, 0 30px 80px -20px rgba(255,194,74,.35); }
-  .leucht::before { content:""; position:absolute; inset:7px; border-radius:20px; pointer-events:none;
-    background:radial-gradient(circle, var(--birne) 0 3.2px, transparent 4px) 0 0 / 22px 22px; opacity:.95;
-    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite:xor; mask-composite:exclude; padding:9px; filter:drop-shadow(0 0 4px rgba(255,194,74,.8)); }
-  .bildschirm { position:relative; container-type:inline-size; aspect-ratio:9 / 16; border-radius:10px; overflow:hidden; background:#000; border:6px solid #0A0507; }
-  .folie { position:absolute; inset:0; padding:11cqw 9cqw; display:flex; flex-direction:column; justify-content:space-between; opacity:0; transition:opacity .9s ease; color:#fff; }
+  /* Bildschirm im Querformat */
+  .tv-wrap { margin:0; }
+  .tv { position:relative; aspect-ratio:16 / 9; background:#000; border:10px solid #0D0A09; border-radius:12px; overflow:hidden; container-type:inline-size;
+    box-shadow:0 0 0 1px #000, 0 0 90px -10px rgba(239,215,162,.28), 0 40px 70px -30px rgba(0,0,0,.8); }
+  .fuss { width:16%; height:12px; margin:0 auto; background:#0D0A09; border-radius:0 0 6px 6px; }
+  .folie { position:absolute; inset:0; opacity:0; transition:opacity .9s ease; }
   .folie.an { opacity:1; }
-  .folie small { font-size:5.6cqw; font-weight:700; opacity:.9; }
-  .folie strong { font-family:var(--display); font-weight:400; font-size:17cqw; line-height:.98; }
-  .folie em { font-style:normal; font-size:6cqw; line-height:1.35; }
-  .folie .pille { align-self:flex-start; background:#fff; color:var(--tinte); border-radius:999px; padding:3cqw 5.5cqw; font-size:5.6cqw; font-weight:700; }
-  .f1 { background:linear-gradient(160deg, #C2185B, #6A1B4D); }
-  .f2 { background:var(--birne); color:var(--samt); }
-  .f2 .pille { background:var(--samt); color:#fff; }
-  .f3 { background:linear-gradient(160deg, #1F3B73, #0F1B36); }
-  .jetzt { margin-top:18px; text-align:center; color:var(--hell-sub); font-size:14px; }
-  .jetzt b { color:var(--birne); font-weight:700; }
+  .folie img { width:100%; height:100%; object-fit:cover; }
+  .badge { position:absolute; top:3.5cqw; right:3.5cqw; background:#1C1513; color:#fff; font-size:2.4cqw; font-weight:600; padding:.8cqw 1.8cqw; border-radius:1.2cqw; }
+  .bsp { display:flex; align-items:center; justify-content:space-between; gap:4cqw; padding:0 9cqw; }
+  .bsp small { display:block; font-size:2.3cqw; font-weight:600; letter-spacing:.14em; text-transform:uppercase; opacity:.75; margin-bottom:1.5cqw; }
+  .bsp strong { display:block; font-family:var(--serif); font-weight:600; font-size:8.4cqw; line-height:1.02; }
+  .bsp .preis { display:inline-block; margin-top:3cqw; font-size:2.8cqw; font-weight:600; padding:1cqw 2.6cqw; border-radius:99px; }
+  .bsp svg { width:26cqw; height:auto; flex:none; }
+  .backerei { background:radial-gradient(120% 120% at 20% 20%, #FFF4DD, #F2D9A8); color:#4A2A16; }
+  .backerei .preis { background:#4A2A16; color:#FFF4DD; }
+  .cafe { background:radial-gradient(120% 120% at 20% 20%, #2D5A46, #1B3D2F); color:#FBF1DE; }
+  .cafe .preis { background:var(--gold-hell); color:#1B3D2F; }
+  .unter { display:flex; justify-content:space-between; gap:12px; margin-top:18px; font-size:14px; color:var(--hell-sub); }
+  .unter b { color:var(--gold-hell); font-weight:600; }
+  .punkte { display:flex; gap:8px; }
+  .punkte button { width:10px; height:10px; padding:0; border-radius:50%; border:0; background:var(--braun3); cursor:pointer; }
+  .punkte button[aria-current="true"] { background:var(--gold); }
   @media (prefers-reduced-motion: reduce) { .folie { transition:none; } }
 
   /* Filmstreifen */
-  .film { height:34px; background:var(--samt); position:relative; }
-  .film::before, .film::after { content:""; position:absolute; left:0; right:0; height:8px; background:repeating-linear-gradient(90deg, transparent 0 10px, rgba(247,240,228,.85) 10px 22px, transparent 22px 32px); }
-  .film::before { top:6px; } .film::after { bottom:6px; }
+  .film { height:30px; background:var(--braun); position:relative; }
+  .film::before, .film::after { content:""; position:absolute; left:0; right:0; height:7px; background:repeating-linear-gradient(90deg, transparent 0 10px, rgba(212,174,106,.55) 10px 21px, transparent 21px 30px); }
+  .film::before { top:5px; } .film::after { bottom:5px; }
 
-  section.abschnitt { padding:104px 0; }
-  @media (max-width: 760px) { section.abschnitt { padding:72px 0; } }
-
-  /* Statement */
-  .statement h2 { font-size:clamp(44px, 7.6vw, 112px); max-width:none; }
-  .statement h2 span { color:var(--rot); }
-  .drei { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:32px; margin-top:56px; padding-top:32px; border-top:2px solid var(--tinte); }
-  .drei p { color:var(--sub); margin-top:6px; }
-  @media (max-width: 760px) { .drei { grid-template-columns:1fr; gap:24px; } }
-
-  /* Programm (Leistungen) */
-  .programm { background:var(--papier); }
+  section.abschnitt { padding:100px 0; }
+  @media (max-width: 760px) { section.abschnitt { padding:68px 0; } }
   .kopfzeile { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:20px 56px; align-items:end; margin-bottom:48px; }
   .kopfzeile .lead { color:var(--sub); }
   @media (max-width: 860px) { .kopfzeile { grid-template-columns:1fr; } }
+
+  /* Vergleich */
+  .vergleich { border:1.5px solid var(--tinte); border-radius:18px; overflow:hidden; background:var(--papier); }
+  .zeile { display:grid; grid-template-columns:minmax(0, .7fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .zeile + .zeile { border-top:1px solid var(--linie); }
+  .zeile > * { padding:20px 24px; display:flex; gap:12px; align-items:flex-start; }
+  .zeile .was { font-weight:600; }
+  .zeile .lk { background:#F6ECDB; }
+  .kopf-zeile > * { padding:18px 24px; font-family:var(--serif); font-weight:600; font-size:22px; }
+  .kopf-zeile .lk { background:var(--braun); color:var(--gold-hell); }
+  .zeichen { flex:none; width:26px; height:26px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:600; font-size:18px; line-height:1; color:#fff; margin-top:1px; }
+  .minus { background:var(--minus); } .plus { background:var(--plus); }
+  .zeile .pl { color:var(--sub); }
+  @media (max-width: 720px) {
+    .zeile { grid-template-columns:1fr 1fr; }
+    .zeile .was { grid-column:1 / -1; padding-bottom:0; }
+    .kopf-zeile .was { display:none; }
+    .zeile > * { padding:14px 16px; font-size:15px; }
+    .kopf-zeile > * { font-size:19px; }
+  }
+
+  /* Programm */
+  .programm { background:var(--papier); }
   .spielplan { list-style:none; margin:0; padding:0; }
-  .spielplan li { display:grid; grid-template-columns:minmax(0, 300px) minmax(0, 1fr); gap:8px 40px; padding:26px 0; border-bottom:1px dashed #CDBBA6; align-items:baseline; }
-  .spielplan li:first-child { border-top:2px solid var(--tinte); }
-  .spielplan h3 { font-family:var(--display); font-weight:400; font-size:32px; line-height:1.05; }
+  .spielplan li { display:grid; grid-template-columns:minmax(0, 320px) minmax(0, 1fr); gap:8px 40px; padding:26px 0; border-bottom:1px dashed #CDB9A0; align-items:baseline; }
+  .spielplan li:first-child { border-top:1.5px solid var(--tinte); }
+  .spielplan h3 { font-family:var(--serif); font-weight:600; font-size:28px; line-height:1.15; }
   .spielplan p { color:var(--sub); }
   @media (max-width: 700px) { .spielplan li { grid-template-columns:1fr; } }
 
   /* Ablauf als Tickets */
-  .ablauf-bereich { background:var(--samt); color:var(--hell); }
+  .ablauf-bereich { background:var(--braun); color:var(--hell); }
+  .ablauf-bereich h2 { color:#FFF8EE; }
   .ablauf-bereich .lead { color:var(--hell-sub); }
   .tickets { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:18px; counter-reset:t; }
-  .ticket { position:relative; background:var(--creme); color:var(--tinte); border-radius:14px; padding:26px 22px 24px;
-    -webkit-mask:radial-gradient(circle 12px at 0 92px, #0000 98%, #000) left/51% 100% no-repeat, radial-gradient(circle 12px at 100% 92px, #0000 98%, #000) right/51% 100% no-repeat;
-            mask:radial-gradient(circle 12px at 0 92px, #0000 98%, #000) left/51% 100% no-repeat, radial-gradient(circle 12px at 100% 92px, #0000 98%, #000) right/51% 100% no-repeat; }
-  .ticket::before { counter-increment:t; content:counter(t); display:block; font-family:var(--display); font-size:46px; line-height:1; color:var(--rot); height:58px; }
-  .ticket::after { content:""; position:absolute; left:18px; right:18px; top:92px; border-top:2px dashed #CDBBA6; }
-  .ticket h3 { margin:24px 0 8px; }
-  .ticket p { color:var(--sub); font-size:16px; }
+  .ticket { position:relative; background:var(--creme); color:var(--tinte); border-radius:14px; padding:24px 22px;
+    -webkit-mask:radial-gradient(circle 12px at 0 88px, #0000 98%, #000) left/51% 100% no-repeat, radial-gradient(circle 12px at 100% 88px, #0000 98%, #000) right/51% 100% no-repeat;
+            mask:radial-gradient(circle 12px at 0 88px, #0000 98%, #000) left/51% 100% no-repeat, radial-gradient(circle 12px at 100% 88px, #0000 98%, #000) right/51% 100% no-repeat; }
+  .ticket::before { counter-increment:t; content:counter(t); display:block; font-family:var(--serif); font-style:italic; font-weight:600; font-size:44px; line-height:1; color:var(--gold-tief); height:58px; }
+  .ticket::after { content:""; position:absolute; left:18px; right:18px; top:88px; border-top:2px dashed #CDB9A0; }
+  .ticket h3 { margin:22px 0 8px; }
+  .ticket p { color:var(--sub); font-size:15px; }
   @media (max-width: 960px) { .tickets { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 540px) { .tickets { grid-template-columns:1fr; } }
 
-  /* Referenzen */
-  .referenzen { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:24px; }
-  .referenz { background:var(--papier); border:2px solid var(--tinte); border-radius:18px; padding:32px; display:flex; flex-direction:column; gap:10px; box-shadow:8px 8px 0 var(--tinte); }
-  .referenz .ort { color:var(--rot); font-weight:700; font-size:15px; }
-  .referenz h3 { font-family:var(--display); font-weight:400; font-size:40px; line-height:1; }
-  .referenz p { color:var(--sub); }
-  .referenz .tags { margin-top:auto; display:flex; flex-wrap:wrap; gap:8px; padding-top:14px; }
-  .referenz .tags span { background:var(--creme); border-radius:999px; padding:5px 13px; font-size:14px; font-weight:600; }
-  @media (max-width: 760px) { .referenzen { grid-template-columns:1fr; } .referenz { box-shadow:5px 5px 0 var(--tinte); } }
-
   /* Termin */
-  .termin { background:var(--samt); color:var(--hell); }
+  .termin { background:var(--braun2); color:var(--hell); }
   .termin .huelle { display:grid; grid-template-columns:minmax(0, .8fr) minmax(0, 1.2fr); gap:56px; align-items:start; }
-  .termin h2 { color:#fff; margin-bottom:20px; }
+  .termin h2 { color:#FFF8EE; margin-bottom:20px; }
   .termin .lead { color:var(--hell-sub); margin-bottom:28px; }
   .haken { list-style:none; padding:0; margin:0 0 32px; display:flex; flex-direction:column; gap:14px; }
   .haken li { display:flex; gap:12px; align-items:flex-start; }
   .haken svg { flex:none; margin-top:3px; }
-  .direkt { border-top:1px solid var(--samt3); padding-top:24px; }
+  .direkt { border-top:1px solid var(--braun3); padding-top:24px; }
   .direkt p { color:var(--hell-sub); margin-bottom:14px; }
-  .direkt p b { color:#fff; }
+  .direkt p b { color:#fff; font-weight:600; }
   .direkt .knoepfe { display:flex; flex-wrap:wrap; gap:10px; }
   .direkt .knopf { min-height:46px; font-size:15px; padding:0 18px; }
-  @media (max-width: 920px) { .termin .huelle { grid-template-columns:1fr; gap:40px; } }
+  @media (max-width: 960px) { .termin .huelle { grid-template-columns:1fr; gap:40px; } }
 
-  .karte { background:var(--papier); color:var(--tinte); border-radius:20px; padding:28px; box-shadow:0 0 0 6px var(--samt2), 0 30px 60px -30px rgba(0,0,0,.6); }
+  .karte { background:var(--papier); color:var(--tinte); border-radius:20px; padding:28px; box-shadow:0 0 0 1px rgba(212,174,106,.35), 0 30px 60px -30px rgba(0,0,0,.6); }
   @media (max-width: 520px) { .karte { padding:20px 16px; } }
-  .schritt { display:flex; align-items:center; gap:10px; font-weight:700; font-size:16px; margin:0 0 14px; }
-  .schritt span { width:28px; height:28px; border-radius:50%; background:var(--samt); color:var(--birne); font-family:var(--display); font-size:15px; display:flex; align-items:center; justify-content:center; }
+  .schritt { display:flex; align-items:center; gap:10px; font-weight:600; font-size:16px; margin:0 0 14px; }
+  .schritt span { width:28px; height:28px; border-radius:50%; background:var(--braun); color:var(--gold-hell); font-family:var(--serif); font-weight:600; font-size:15px; display:flex; align-items:center; justify-content:center; }
   .tage { display:flex; gap:8px; overflow-x:auto; padding:2px 2px 8px; scrollbar-width:thin; max-width:100%; }
   .tag { flex:0 0 auto; min-width:64px; padding:10px 8px; border:1.5px solid var(--linie); border-radius:14px; background:transparent; color:var(--tinte); cursor:pointer; text-align:center; font:inherit; line-height:1.3; }
-  .tag b { display:block; font-family:var(--display); font-weight:400; font-size:26px; line-height:1.15; }
+  .tag b { display:block; font-family:var(--serif); font-weight:600; font-size:24px; line-height:1.2; }
   .tag small { font-size:12px; color:var(--sub); }
-  .tag[aria-pressed="true"] { background:var(--samt); border-color:var(--samt); color:var(--birne); }
+  .tag[aria-pressed="true"] { background:var(--braun); border-color:var(--braun); color:var(--gold-hell); }
   .tag[aria-pressed="true"] small { color:var(--hell); }
   .zeiten { display:grid; grid-template-columns:repeat(auto-fill, minmax(84px, 1fr)); gap:8px; }
   .zeit { min-height:48px; border:1.5px solid var(--linie); border-radius:12px; background:transparent; color:var(--tinte); cursor:pointer; font:inherit; font-weight:600; }
   .zeit:hover, .tag:hover { border-color:var(--tinte); }
-  .zeit[aria-pressed="true"] { background:var(--birne); border-color:var(--birne); color:var(--samt); }
+  .zeit[aria-pressed="true"] { background:var(--gold); border-color:var(--gold); color:var(--braun); }
   .laden-text { color:var(--sub); font-size:15px; }
   #formular { display:none; margin-top:28px; padding-top:24px; border-top:2px dashed var(--linie); }
   .gewaehlt { margin:0 0 18px; font-size:16px; }
-  .gewaehlt b { color:var(--rot); }
+  .gewaehlt b { color:var(--gold-tief); }
   fieldset { border:0; padding:0; margin:0 0 18px; min-width:0; }
   legend { font-size:14px; font-weight:600; color:var(--sub); margin-bottom:8px; padding:0; }
   .arten { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px; }
-  .arten label { position:relative; display:flex; flex-direction:column; gap:2px; padding:12px; border:1.5px solid var(--linie); border-radius:12px; cursor:pointer; font-size:15px; font-weight:700; margin:0; }
+  .arten label { position:relative; display:flex; flex-direction:column; gap:2px; padding:12px; border:1.5px solid var(--linie); border-radius:12px; cursor:pointer; font-size:15px; font-weight:600; margin:0; }
   .arten label small { font-weight:400; color:var(--sub); font-size:13px; }
   .arten input { position:absolute; opacity:0; width:1px; height:1px; }
   .arten label:has(input:checked) { border-color:var(--tinte); background:var(--creme); box-shadow:inset 0 0 0 1px var(--tinte); }
-  .arten label:has(input:focus-visible) { outline:3px solid var(--birne); outline-offset:2px; }
+  .arten label:has(input:focus-visible) { outline:3px solid var(--gold); outline-offset:2px; }
   @media (max-width: 520px) { .arten { grid-template-columns:1fr; } .arten label { flex-direction:row; justify-content:space-between; align-items:center; } }
   .felder { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
   .felder .voll { grid-column:1 / -1; }
@@ -186,34 +194,33 @@
   .feld label { display:block; font-size:14px; font-weight:600; color:var(--sub); margin-bottom:6px; }
   input[type=text], input[type=email], input[type=tel], textarea { width:100%; min-height:50px; padding:12px 14px; border-radius:12px; border:1.5px solid var(--linie); background:#fff; color:var(--tinte); font:inherit; font-size:16px; }
   textarea { min-height:0; resize:vertical; }
-  input:focus, textarea:focus { outline:none; border-color:var(--tinte); box-shadow:0 0 0 3px rgba(255,194,74,.55); }
-  .absenden { width:100%; margin-top:20px; min-height:56px; font-size:18px; }
+  input:focus, textarea:focus { outline:none; border-color:var(--tinte); box-shadow:0 0 0 3px rgba(212,174,106,.5); }
+  .absenden { width:100%; margin-top:20px; min-height:56px; font-size:17px; }
   .absenden:disabled { opacity:.6; cursor:default; }
   .hinweis { color:var(--sub); font-size:13px; line-height:1.5; margin-top:12px; }
-  .fehler { color:#A11D26; font-size:15px; margin-top:10px; font-weight:600; }
+  .fehler { color:#9B2C1F; font-size:15px; margin-top:10px; font-weight:600; }
   .banner { border-radius:12px; padding:14px 16px; margin-bottom:20px; background:var(--creme); font-size:15px; line-height:1.5; }
   .fertig { text-align:center; padding:28px 8px; }
-  .fertig h3 { font-family:var(--display); font-weight:400; font-size:44px; margin:18px 0 10px; }
+  .fertig h3 { font-family:var(--serif); font-weight:600; font-size:38px; margin:18px 0 10px; }
   .fertig p { color:var(--sub); margin:6px auto; max-width:40ch; }
   .fertig svg { margin:0 auto; }
 
   /* FAQ */
   .faq { max-width:860px; }
-  .faq details { border-bottom:1px dashed #CDBBA6; }
-  .faq details:first-child { border-top:2px solid var(--tinte); }
-  .faq summary { list-style:none; cursor:pointer; padding:22px 48px 22px 0; position:relative; font-weight:700; font-size:20px; }
+  .faq details { border-bottom:1px dashed #CDB9A0; }
+  .faq details:first-child { border-top:1.5px solid var(--tinte); }
+  .faq summary { list-style:none; cursor:pointer; padding:22px 48px 22px 0; position:relative; font-family:var(--serif); font-weight:600; font-size:21px; }
   .faq summary::-webkit-details-marker { display:none; }
-  .faq summary::after { content:"+"; position:absolute; right:6px; top:50%; transform:translateY(-50%); font-family:var(--display); font-size:34px; color:var(--rot); line-height:1; }
+  .faq summary::after { content:"+"; position:absolute; right:6px; top:50%; transform:translateY(-50%); font-size:30px; color:var(--gold-tief); line-height:1; font-family:var(--text); }
   .faq details[open] summary::after { content:"–"; }
   .faq details p { padding:0 0 24px; color:var(--sub); max-width:66ch; }
 
-  /* Schlussvorhang */
-  .vorhang { background:var(--rot); color:#fff; text-align:center; padding:96px 0; position:relative; overflow:hidden;
-    background-image:repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 2px, transparent 2px 34px, rgba(255,255,255,.05) 34px 36px, transparent 36px 70px); }
-  .vorhang h2 { font-size:clamp(44px, 7vw, 96px); margin:0 auto 18px; max-width:16ch; }
-  .vorhang p { font-size:19px; margin:0 auto 32px; max-width:46ch; color:#FBE3E5; }
+  /* Schluss */
+  .vorhang { background:radial-gradient(80% 120% at 50% 0%, #43342D, var(--braun) 70%); color:#fff; text-align:center; padding:96px 0; }
+  .vorhang h2 { font-size:clamp(40px, 6vw, 76px); margin:0 auto 18px; max-width:16ch; color:#FFF8EE; }
+  .vorhang p { font-size:18px; margin:0 auto 32px; max-width:46ch; color:var(--hell-sub); }
 
-  .fuss-bereich { background:var(--samt); color:var(--hell-sub); padding:36px 0 110px; font-size:14px; }
+  .fuss-bereich { background:var(--braun); color:var(--hell-sub); padding:32px 0 110px; font-size:14px; border-top:1px solid var(--braun3); }
   .fuss-bereich .huelle { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
   .fuss-bereich nav { display:flex; gap:20px; }
 
@@ -227,13 +234,13 @@
 <header class="kopf">
   <div class="huelle">
     <a class="marke" href="#" aria-label="Ladenkino, zum Seitenanfang">
-      <svg width="36" height="32" viewBox="0 0 36 32" aria-hidden="true"><rect x="1" y="1" width="34" height="22" rx="4" fill="#FFC24A"/><path d="M15 7v10l8-5z" fill="#1B0F14"/><path d="M12 30h12" stroke="#FFC24A" stroke-width="3" stroke-linecap="round"/></svg>
-      <b>Ladenkino</b>
+      <svg width="36" height="33" viewBox="0 0 40 37" aria-hidden="true"><rect x="2" y="3" width="36" height="32" rx="5" fill="none" stroke="#D4AE6A" stroke-width="2.6"/><path d="M3.3 4.3h33.4v6.2q-3.34 4.2-6.68 0q-3.34 4.2-6.68 0q-3.34 4.2-6.68 0q-3.34 4.2-6.68 0q-3.34 4.2-6.68 0z" fill="#D4AE6A"/><path d="M16 18.5v11l9-5.5z" fill="#D4AE6A"/></svg>
+      <b>LADENKINO</b>
     </a>
     <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#vergleich">Warum Bildschirm</a>
       <a href="#programm">Leistungen</a>
       <a href="#ablauf">Ablauf</a>
-      <a href="#referenzen">Referenzen</a>
       <a href="#faq">Fragen</a>
     </nav>
     <a class="knopf" href="#termin">Termin buchen</a>
@@ -244,40 +251,63 @@
   <section class="hero">
     <div class="huelle">
       <div>
-        <h1>Ihr Schaufenster wird zum <span>Kino.</span></h1>
-        <p class="lead">Wir bringen Bildschirme in Ihr Schaufenster und in Ihren Laden, drehen die Werbevideos dafür und kümmern uns danach um alles. Für Studios, Salons und Geschäfte in Ingolstadt.</p>
+        <h1>Ihr Laden verdient einen <span class="gold">Auftritt.</span></h1>
+        <p class="lead">Wir bringen Bildschirme in Ihr Schaufenster und in Ihren Laden, erstellen aus Ihren Bildern und Infos die passenden Folien und kümmern uns danach um alles. Für Studios, Salons, Cafés und Geschäfte aller Art.</p>
         <div class="hero-knoepfe">
           <a class="knopf" href="#termin">Kostenloses Erstgespräch buchen</a>
           <a class="knopf rand" href="tel:+4915170160807">Lieber anrufen</a>
         </div>
         <ul class="fakten">
-          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.5" fill="none" stroke="#FFC24A" stroke-width="1.6"/><path d="M9 5v4l2.6 1.6" fill="none" stroke="#FFC24A" stroke-width="1.6" stroke-linecap="round"/></svg>30 Minuten, kostenlos</li>
-          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 16s5.5-4.8 5.5-9a5.5 5.5 0 0 0-11 0c0 4.2 5.5 9 5.5 9z" fill="none" stroke="#FFC24A" stroke-width="1.6"/><circle cx="9" cy="7" r="1.9" fill="#FFC24A"/></svg>Vor Ort, per Video oder Telefon</li>
-          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.4l3.4 3.3 7.6-7.7" fill="none" stroke="#FFC24A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Videos inklusive</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.5" fill="none" stroke="#D4AE6A" stroke-width="1.6"/><path d="M9 5v4l2.6 1.6" fill="none" stroke="#D4AE6A" stroke-width="1.6" stroke-linecap="round"/></svg>10 Minuten, kostenlos</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 5.5h12v8H3z" fill="none" stroke="#D4AE6A" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 16h4" stroke="#D4AE6A" stroke-width="1.6" stroke-linecap="round"/></svg>Per Video, Telefon oder vor Ort</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.4l3.4 3.3 7.6-7.7" fill="none" stroke="#D4AE6A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Folien inklusive</li>
         </ul>
       </div>
 
-      <figure class="leinwand" aria-label="Beispiel: Bildschirm mit wechselnder Werbung, eingerahmt wie eine Kino-Leuchtreklame" style="margin:0">
-        <div class="leucht">
-          <div class="bildschirm" aria-hidden="true">
-            <div class="folie f1 an"><small>Heute im Studio</small><strong>Noch Termine frei.</strong><span class="pille">Einfach reinkommen</span></div>
-            <div class="folie f2"><small>Neu ab dieser Woche</small><strong>Die Herbst&shy;farben sind da.</strong><em>Fragen Sie an der Theke nach.</em></div>
-            <div class="folie f3"><small>Folgen Sie uns</small><strong>Mehr auf Instagram.</strong><span class="pille">@ihrgeschaeft</span></div>
+      <figure class="tv-wrap" aria-label="Bildschirm im Querformat mit einer echten Folie von Tommy Beauty Salon und zwei Beispielfolien">
+        <div class="tv">
+          <div class="folie an" data-text="<b>Echte Folie:</b> Tommy Beauty Salon, Ingolstadt">
+            <img src="tommy-folie.webp" width="1280" height="720" alt="Folie von Tommy Beauty Salon: Folgt uns auf Instagram, @tommy.beauty.salon, mit QR-Code">
+          </div>
+          <div class="folie bsp backerei" data-text="<b>Beispielfolie:</b> Bäckerei" aria-hidden="true">
+            <span class="badge">Beispiel</span>
+            <div><small>Bäckerei, frisch</small><strong>Butter&shy;brezel</strong><span class="preis">1,20 €</span></div>
+            <svg viewBox="0 0 120 100" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M30 80C8 64 12 26 40 22C58 20 64 36 60 50C56 36 62 20 80 22C108 26 112 64 90 80M30 80C44 70 54 58 62 42M90 80C76 70 66 58 58 42" stroke="#8A4B1F" stroke-width="12"/><path d="M30 80C8 64 12 26 40 22C58 20 64 36 60 50C56 36 62 20 80 22C108 26 112 64 90 80" stroke="#C07A3A" stroke-width="4" opacity=".55"/></g><g fill="#FFF4DD"><circle cx="24" cy="48" r="2.2"/><circle cx="96" cy="50" r="2.2"/><circle cx="44" cy="26" r="2"/><circle cx="78" cy="27" r="2"/><circle cx="60" cy="64" r="2"/></g></svg>
+          </div>
+          <div class="folie bsp cafe" data-text="<b>Beispielfolie:</b> Café" aria-hidden="true">
+            <span class="badge">Beispiel</span>
+            <div><small>Café, Winterkarte</small><strong>Heiße Schokolade</strong><span class="preis">3,50 €</span></div>
+            <svg viewBox="0 0 120 110" aria-hidden="true"><path d="M44 22c-4 6 4 9 0 15M60 18c-4 6 4 9 0 15M76 22c-4 6 4 9 0 15" fill="none" stroke="#FBF1DE" stroke-width="3" stroke-linecap="round" opacity=".7"/><ellipse cx="60" cy="48" rx="32" ry="10" fill="#FFF8EE"/><path d="M28 48v34c0 10 14 18 32 18s32-8 32-18V48" fill="#F3E3C8"/><path d="M92 58c14 0 14 22 0 22" fill="none" stroke="#F3E3C8" stroke-width="7"/><ellipse cx="60" cy="48" rx="28" ry="7" fill="#6B3E22"/><circle cx="50" cy="45" r="7" fill="#FFF8EE"/><circle cx="62" cy="43" r="8" fill="#FFF8EE"/><circle cx="72" cy="46" r="6" fill="#FFF8EE"/></svg>
           </div>
         </div>
-        <figcaption class="jetzt"><b>Jetzt läuft:</b> Ihre Werbung, rund um die Uhr</figcaption>
+        <div class="fuss" aria-hidden="true"></div>
+        <figcaption class="unter"><span id="folienText"><b>Echte Folie:</b> Tommy Beauty Salon, Ingolstadt</span>
+          <span class="punkte" id="punkte" aria-label="Folie wählen"></span></figcaption>
       </figure>
     </div>
   </section>
   <div class="film" aria-hidden="true"></div>
 
-  <section class="abschnitt statement" aria-labelledby="t-statement">
+  <section class="abschnitt" id="vergleich" aria-labelledby="t-vergleich">
     <div class="huelle">
-      <h2 id="t-statement">Ein Plakat steht still. <span>Ihr Ladenkino läuft.</span></h2>
-      <div class="drei">
-        <div><h3>Bewegung fällt auf</h3><p>Ein laufendes Video sieht man von der anderen Straßenseite. Ein Plakat übersieht man nach ein paar Tagen.</p></div>
-        <div><h3>Immer aktuell</h3><p>Neue Angebote oder freie Termine tauschen wir aus der Ferne aus, ohne Druck und ohne Anfahrt.</p></div>
-        <div><h3>Kein Aufwand für Sie</h3><p>Sie schicken uns Infos und Fotos. Wir machen daraus Videos und spielen sie aus.</p></div>
+      <div class="kopfzeile">
+        <h2 id="t-vergleich">Ein Plakat steht still. <span class="gold" style="background-image:linear-gradient(180deg,#C79A4F,#A77D3C)">Ihr Ladenkino läuft.</span></h2>
+        <p class="lead">Wer am Laden vorbeigeht, schaut dahin, wo sich etwas tut. Genau dort zeigen Sie Ihre Angebote, freie Termine und Ihre Arbeit.</p>
+      </div>
+      <div class="vergleich" role="table" aria-label="Vergleich Plakat und Ladenkino">
+        <div class="zeile kopf-zeile" role="row"><div class="was" role="columnheader"></div><div role="columnheader">Plakat</div><div class="lk" role="columnheader">Ladenkino</div></div>
+        <div class="zeile" role="row"><div class="was" role="rowheader">Aufmerksamkeit</div>
+          <div class="pl" role="cell"><span class="zeichen minus" aria-label="Nachteil">−</span>Steht still und wird nach ein paar Tagen übersehen</div>
+          <div class="lk" role="cell"><span class="zeichen plus" aria-label="Vorteil">+</span>Wechselnde Folien ziehen die Blicke an</div></div>
+        <div class="zeile" role="row"><div class="was" role="rowheader">Aktualität</div>
+          <div class="pl" role="cell"><span class="zeichen minus" aria-label="Nachteil">−</span>Jede Änderung heißt neu drucken</div>
+          <div class="lk" role="cell"><span class="zeichen plus" aria-label="Vorteil">+</span>Neue Angebote tauschen wir aus der Ferne aus</div></div>
+        <div class="zeile" role="row"><div class="was" role="rowheader">Botschaften</div>
+          <div class="pl" role="cell"><span class="zeichen minus" aria-label="Nachteil">−</span>Ein Motiv, eine Botschaft</div>
+          <div class="lk" role="cell"><span class="zeichen plus" aria-label="Vorteil">+</span>Mehrere Folien in einer Playlist</div></div>
+        <div class="zeile" role="row"><div class="was" role="rowheader">Aufsehen bei Nacht</div>
+          <div class="pl" role="cell"><span class="zeichen minus" aria-label="Nachteil">−</span>Im Dunkeln kaum zu sehen</div>
+          <div class="lk" role="cell"><span class="zeichen plus" aria-label="Vorteil">+</span>Leuchtet und fällt auch abends und nachts auf</div></div>
       </div>
     </div>
   </section>
@@ -286,13 +316,12 @@
     <div class="huelle">
       <div class="kopfzeile">
         <h2 id="t-programm">Unser Programm für Ihren Laden</h2>
-        <p class="lead">Alles aus einer Hand, vom Bildschirm bis zum Video. Um Technik müssen Sie sich nicht kümmern.</p>
+        <p class="lead">Alles aus einer Hand, vom Bildschirm bis zur fertigen Playlist. Um Technik müssen Sie sich nicht kümmern.</p>
       </div>
       <ul class="spielplan">
         <li><h3>Schaufenster-Display</h3><p>Ein heller Bildschirm hinter der Scheibe, der nach draußen wirbt, auch abends und am Wochenende.</p></li>
         <li><h3>Bildschirm im Laden</h3><p>Für Wartebereich oder Theke: Preise, Angebote, Ihre Arbeiten und Ihr Instagram, während Kunden warten. Hängt schon ein Fernseher, nutzen wir ihn oft einfach mit.</p></li>
-        <li><h3>Werbevideos</h3><p>Aus Ihren Infos und Fotos gestalten wir passende Videos in Ihrem Stil und passen sie an, bis sie Ihnen gefallen.</p></li>
-        <li><h3>Laufende Betreuung</h3><p>Wir richten alles ein, steuern die Inhalte aus der Ferne und tauschen sie aus, wenn Sie etwas Neues haben.</p></li>
+        <li><h3>Laufende Betreuung</h3><p>Aus Ihren Bildern, Ihrem Logo und Ihren Infos erstellen wir die Folien und stellen die Playlist zusammen. Haben Sie etwas Neues, tauschen wir sie aus der Ferne aus.</p></li>
       </ul>
     </div>
   </section>
@@ -301,39 +330,15 @@
   <section class="abschnitt ablauf-bereich" id="ablauf" aria-labelledby="t-ablauf">
     <div class="huelle">
       <div class="kopfzeile">
-        <h2 id="t-ablauf" style="color:#fff">In vier Schritten zur Premiere</h2>
-        <p class="lead">Vom ersten Gespräch bis zum ersten Video vergehen meist nur wenige Tage.</p>
+        <h2 id="t-ablauf">In vier Schritten zur Premiere</h2>
+        <p class="lead">Vom ersten Gespräch bis zur laufenden Playlist vergehen meist nur wenige Tage.</p>
       </div>
       <ol class="tickets">
-        <li class="ticket"><h3>Erstgespräch</h3><p>30 Minuten vor Ort, per Video oder Telefon. Wir klären, wo ein Bildschirm bei Ihnen am meisten bringt.</p></li>
+        <li class="ticket"><h3>Erstgespräch</h3><p>10 Minuten per Video, Telefon oder vor Ort. Wir klären, wo ein Bildschirm bei Ihnen am meisten bringt.</p></li>
         <li class="ticket"><h3>Passende Hardware</h3><p>Wir empfehlen ein Gerät, Sie kaufen es auf Ihre Firma und es gehört Ihnen. Wir richten alles ein.</p></li>
-        <li class="ticket"><h3>Ihre Videos</h3><p>Aus Ihren Infos und Fotos machen wir die Werbevideos und stimmen sie mit Ihnen ab.</p></li>
-        <li class="ticket"><h3>Premiere</h3><p>Die Videos laufen automatisch. Neue Angebote schicken Sie uns einfach, wir tauschen sie aus.</p></li>
+        <li class="ticket"><h3>Ihre Folien</h3><p>Aus Ihren Bildern und Infos erstellen wir die Folien und stimmen sie mit Ihnen ab.</p></li>
+        <li class="ticket"><h3>Premiere</h3><p>Die Playlist läuft automatisch. Neue Angebote schicken Sie uns einfach, wir tauschen die Folien aus.</p></li>
       </ol>
-    </div>
-  </section>
-  <div class="film" aria-hidden="true"></div>
-
-  <section class="abschnitt" id="referenzen" aria-labelledby="t-referenzen">
-    <div class="huelle">
-      <div class="kopfzeile">
-        <h2 id="t-referenzen">Schon im Programm</h2>
-        <p class="lead" style="color:var(--sub)">Diese Geschäfte in Ingolstadt werben bereits mit uns. Wir starten bewusst lokal, damit wir schnell bei Ihnen sind.</p>
-      </div>
-      <div class="referenzen">
-        <article class="referenz">
-          <span class="ort">Nagelstudio, Ingolstadt</span>
-          <h3>Felicity Nails</h3>
-          <p>Wir betreuen den Bildschirm im Laden und spielen die Inhalte nach den Wünschen der Inhaberin aus.</p>
-          <div class="tags"><span>Bildschirm im Laden</span><span>Betreuung</span></div>
-        </article>
-        <article class="referenz">
-          <span class="ort">Beauty-Studio, Ingolstadt</span>
-          <h3>Tommy Beauty Studio</h3>
-          <p>Werbung im Schaufenster und auf dem Bildschirm im Studio. Aus den Infos und Ideen des Studios entstehen die Werbevideos.</p>
-          <div class="tags"><span>Schaufenster-Display</span><span>Bildschirm im Laden</span><span>Werbevideos</span></div>
-        </article>
-      </div>
     </div>
   </section>
 
@@ -341,11 +346,11 @@
     <div class="huelle">
       <div>
         <h2 id="t-termin">Ihr kostenloses Erstgespräch</h2>
-        <p class="lead">Suchen Sie sich einen freien Termin aus. Die Bestätigung kommt sofort per Mail, eine Erinnerung vorher.</p>
+        <p class="lead">10 Minuten genügen. Suchen Sie sich einen freien Termin aus, die Bestätigung kommt sofort per Mail und eine Erinnerung vorher.</p>
         <ul class="haken">
-          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#FFC24A" stroke-width="1.6"/><path d="M6 10.2l2.8 2.8L14 7.5" fill="none" stroke="#FFC24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Wir schauen, wo ein Bildschirm bei Ihnen am meisten bringt</li>
-          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#FFC24A" stroke-width="1.6"/><path d="M6 10.2l2.8 2.8L14 7.5" fill="none" stroke="#FFC24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Sie sehen Beispiele, wie Ihre Werbung aussehen kann</li>
-          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#FFC24A" stroke-width="1.6"/><path d="M6 10.2l2.8 2.8L14 7.5" fill="none" stroke="#FFC24A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Sie bekommen ein festes Angebot, kostenlos und unverbindlich</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#D4AE6A" stroke-width="1.6"/><path d="M6 10.2l2.8 2.8L14 7.5" fill="none" stroke="#D4AE6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Wir schauen, wo ein Bildschirm bei Ihnen am meisten bringt</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#D4AE6A" stroke-width="1.6"/><path d="M6 10.2l2.8 2.8L14 7.5" fill="none" stroke="#D4AE6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Sie sehen Beispiele, wie Ihre Folien aussehen können</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#D4AE6A" stroke-width="1.6"/><path d="M6 10.2l2.8 2.8L14 7.5" fill="none" stroke="#D4AE6A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Sie bekommen ein festes Angebot, kostenlos und unverbindlich</li>
         </ul>
         <div class="direkt">
           <p>Ihre Ansprechpartner: <b>Jona Bartenbach und Jakob Able</b>. Lieber direkt sprechen?</p>
@@ -396,19 +401,19 @@
     <div class="huelle">
       <div class="kopfzeile"><h2 id="t-faq">Häufige Fragen</h2></div>
       <div class="faq">
-        <details open><summary>Was kostet das?</summary><p>Sie zahlen eine einmalige Einrichtung und eine feste monatliche Betreuung, darin sind die Videos enthalten. Den Bildschirm kaufen Sie selbst, er gehört Ihnen. Die genauen Preise hängen davon ab, was Sie brauchen. Im Erstgespräch bekommen Sie ein festes Angebot ohne versteckte Kosten.</p></details>
-        <details><summary>Ich habe schon einen Fernseher. Brauche ich Sie trotzdem?</summary><p>Gerade dann lohnt es sich: Wir machen aus dem Fernseher einen Werbebildschirm, gestalten die Videos und tauschen sie aus der Ferne aus. Sie müssen nichts mehr selbst einstellen.</p></details>
-        <details><summary>Wer macht die Videos?</summary><p>Wir. Sie schicken uns Infos, Fotos oder Ideen, wir gestalten daraus die Werbevideos und passen sie an, bis sie Ihnen gefallen.</p></details>
-        <details><summary>Kann ich die Inhalte ändern lassen?</summary><p>Ja. Haben Sie ein neues Angebot oder eine Aktion, schicken Sie uns kurz Bescheid. Wir tauschen die Inhalte aus der Ferne aus.</p></details>
-        <details><summary>Arbeiten Sie nur in Ingolstadt?</summary><p>Wir starten in Ingolstadt und Umgebung, damit wir schnell vor Ort sind. Per Video-Call beraten wir auch Geschäfte außerhalb.</p></details>
+        <details open><summary>Was kostet das?</summary><p>Sie zahlen eine einmalige Einrichtung und eine feste monatliche Betreuung, darin sind die Folien enthalten. Den Bildschirm kaufen Sie selbst, er gehört Ihnen. Die genauen Preise hängen davon ab, was Sie brauchen. Im Erstgespräch bekommen Sie ein festes Angebot ohne versteckte Kosten.</p></details>
+        <details><summary>Ich habe schon einen Fernseher. Brauche ich Sie trotzdem?</summary><p>Gerade dann lohnt es sich: Wir machen aus dem Fernseher einen Werbebildschirm, erstellen die Folien und tauschen sie aus der Ferne aus. Sie müssen nichts mehr selbst einstellen.</p></details>
+        <details><summary>Wer erstellt die Folien?</summary><p>Wir. Sie schicken uns Fotos, Ihr Logo und die Infos, die gezeigt werden sollen. Daraus erstellen wir die Folien, stellen die Playlist zusammen und passen alles an, bis es Ihnen gefällt.</p></details>
+        <details><summary>Kann ich die Inhalte ändern lassen?</summary><p>Ja. Haben Sie ein neues Angebot oder eine Aktion, schicken Sie uns kurz Bescheid. Wir tauschen die Folien aus der Ferne aus.</p></details>
+        <details><summary>Arbeiten Sie nur in Ingolstadt?</summary><p>Nein. Folien und Betreuung laufen aus der Ferne, deshalb arbeiten wir auch mit Geschäften außerhalb von Ingolstadt. Das Erstgespräch führen wir dann per Video oder Telefon.</p></details>
       </div>
     </div>
   </section>
 
   <section class="vorhang" aria-labelledby="t-vorhang">
     <div class="huelle">
-      <h2 id="t-vorhang">Vorhang auf für Ihren Laden.</h2>
-      <p>In 30 Minuten wissen Sie, was ein Bildschirm bei Ihnen bringt und was er kostet.</p>
+      <h2 id="t-vorhang">Vorhang auf für <span class="gold">Ihren Laden.</span></h2>
+      <p>In 10 Minuten wissen Sie, was ein Bildschirm bei Ihnen bringt und was er kostet.</p>
       <a class="knopf" href="#termin">Kostenloses Erstgespräch buchen</a>
     </div>
   </section>
@@ -442,11 +447,20 @@
     io.observe($('termin')); io.observe(document.querySelector('.hero'));
   }
 
-  // Bildschirm-Folien wechseln
+  // Folien auf dem Bildschirm: automatisch wechseln, per Punkt wählbar
   (function () {
-    var f = document.querySelectorAll('.folie'), i = 0;
-    if (ruhig) return;
-    setInterval(function () { f[i].classList.remove('an'); i = (i + 1) % f.length; f[i].classList.add('an'); }, 3200);
+    var f = document.querySelectorAll('.folie'), i = 0, timer, txt = document.getElementById('folienText'), pk = document.getElementById('punkte');
+    f.forEach(function (_, n) {
+      var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Folie ' + (n + 1));
+      b.addEventListener('click', function () { zeige(n); starte(); }); pk.appendChild(b);
+    });
+    function zeige(n) {
+      f[i].classList.remove('an'); i = n; f[i].classList.add('an');
+      txt.innerHTML = f[i].dataset.text;
+      pk.querySelectorAll('button').forEach(function (b, k) { b.setAttribute('aria-current', k === i); });
+    }
+    function starte() { clearInterval(timer); if (!ruhig) timer = setInterval(function () { zeige((i + 1) % f.length); }, 4500); }
+    zeige(0); starte();
   })();
 
   function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
