@@ -224,7 +224,9 @@
 
   .fuss-bereich { background:var(--braun); color:var(--hell-sub); padding:32px 0 110px; font-size:14px; border-top:1px solid var(--braun3); }
   .fuss-bereich .huelle { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
-  .fuss-bereich nav { display:flex; gap:20px; }
+  .fuss-bereich nav { display:flex; flex-wrap:wrap; gap:8px 20px; }
+  .link-knopf { padding:0; border:0; background:none; color:inherit; font:inherit; text-decoration:underline; cursor:pointer; }
+  body { --st-flaeche:var(--papier); --st-text:var(--tinte); --st-knopf:var(--braun); --st-knopftext:var(--gold-hell); }
 
   .leiste { position:fixed; left:12px; right:12px; bottom:12px; z-index:30; display:none; }
   .leiste .knopf { width:100%; box-shadow:0 12px 30px -8px rgba(0,0,0,.6); }
@@ -369,7 +371,7 @@
           <p class="schritt" style="margin-top:24px"><span>2</span>Uhrzeit wählen</p>
           <div class="zeiten" id="zeiten" role="group" aria-label="Uhrzeit wählen"></div>
         </div>
-        <form id="formular" novalidate>
+        <form id="formular" data-clarity-mask="true" novalidate>
           <p class="schritt"><span>3</span>Ihre Angaben</p>
           <p class="gewaehlt">Termin: <b id="auswahl"></b></p>
           <fieldset>
@@ -421,7 +423,7 @@
 <footer class="fuss-bereich">
   <div class="huelle">
     <span>Ladenkino – Jakob Maximilian Able &amp; Jona Ruben Bartenbach GbR, Wolnzach</span>
-    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><button type="button" class="link-knopf" data-statistik-einstellungen hidden>Statistik-Einstellungen</button></nav>
   </div>
 </footer>
 
@@ -563,5 +565,6 @@
     laden();
   }
 </script>
+<script src="statistik.js" data-clarity="" defer></script>
 </body>
 </html>
